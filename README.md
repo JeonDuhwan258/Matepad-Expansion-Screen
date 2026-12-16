@@ -1,2 +1,2 @@
 # Matepad-Expansion-Screen
-个人使用，把Matepad 2024作为拓展屏接给windows，网上的开源软件延迟有点高
+本项目记录华为 MatePad 通过 USB 作为 Windows 扩展显示器的实践
